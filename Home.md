@@ -2,7 +2,7 @@ Welcome to the IS\_202610\_E3 wiki!
 
 
 
-\- \[CoinCount APP](wiki/CoinCountAPP.pdf)
+\- \[CoinCount APP](https://github.com/UDFJDC-IngenieriaSoftware/IS\_202610\_E3/wiki/CoinCountAPP.pdf)
 
-\- \[Financial Spends](wiki/FinancialSpends.pdf)
+\- \[Financial Spends](https://github.com/UDFJDC-IngenieriaSoftware/IS\_202610\_E3/wiki/FinancialSpends.pdf)
 
