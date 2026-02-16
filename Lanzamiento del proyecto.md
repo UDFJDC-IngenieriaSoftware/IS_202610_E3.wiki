@@ -25,7 +25,7 @@
       </a>.
     </li>
 
-    <li>
+  <li>
       Se tendrá de forma opcional una sesión semanal los días sábados a
       las 6:00pm para atender temas prioritarios referentes al proyecto, este
       se realizará en el siguiente meet virtual<br>
@@ -34,13 +34,13 @@
       </a>.
     </li>
 
-    <li>
+  <li>
       Se usará un chat grupal en WathsApp (Solo miembros del equipo) para
       resolver dudas e ir adelantando temas cortos que se puedan ir revisando
       mediante audios y texto.
     </li>
 
-    <li>
+  <li>
       En caso de presentarse incumplimiento(s) por parte de un miembro del
       equipo y los otros miembros consideren que este incumpliento(s) amerita
       el retiro del proyecto de este miembro se informará al profesor el retiro
@@ -52,7 +52,7 @@
       cuestión.
     </li>
 
-    <li>
+  <li>
       Las tareas, asignación y el registro de la atención y estado de cada una
       de ellas relacionadas al proyecto serán gestionadas mediante el
       aplicativo Jira en el siguiente Dashboard:
@@ -61,20 +61,20 @@
       </a>.
     </li>
 
-    <li>
+  <li>
       El grupo de tareas será atendido en un sprint periódico cada 15 días,
       donde en el inicio de este se defina las tareas que se van a atender y la
       asignación de estas y al final de cada sprint se revisará que aspectos se
       pueden mejorar en los posteriores Sprints y que lecciones aprendidas podemos rescatar de este.
     </li>
 
-    <li>
+  <li>
       El líder será la persona que defina los lineamientos del proyecto, en un
       consenso mediante una reunión de equipo el cual concluirá en un acta
       donde cada miembro firmará afirmando que está de acuerdo con esto.
     </li>
 
-    <li>
+  <li>
       Con el fin de tomar en lo posible la mejor decisión respecto a temas del
       proyecto, se buscará el consenso de la decisión entre los miembros del
       equipo, en tal caso de no haber un acuerdo mutuo en un tema puntual
