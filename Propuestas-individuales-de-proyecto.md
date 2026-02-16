@@ -1,8 +1,14 @@
 <div style="max-width: 900px; margin: auto; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; line-height: 1.6;">
 
+
+
 &nbsp; <h1>📂 Propuestas Individuales de Proyecto</h1>
 
-&nbsp; <p>Esta carpeta contiene las propuestas individuales de proyecto.</p>
+&nbsp; <p>
+
+&nbsp;   Esta carpeta contiene las propuestas individuales de proyecto.
+
+&nbsp; </p>
 
 &nbsp; <hr>
 
@@ -15,6 +21,8 @@
 &nbsp;   <li><a href="https://github.com/UDFJDC-IngenieriaSoftware/IS%5F202610%5FE3/wiki/Village.pdf">Proyecto Village</a></li>
 
 &nbsp; </ul>
+
+
 
 </div>
 
