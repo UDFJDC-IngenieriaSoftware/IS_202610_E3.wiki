@@ -22,11 +22,7 @@
 
 &nbsp;   <li>
 
-&nbsp;     <a href="https://github.com/UDFJDC-IngenieriaSoftware/IS\_202610\_E3/wiki/CoinCountAPP.pdf">
-
-&nbsp;       Proyecto CoinCount APP
-
-&nbsp;     </a>
+&nbsp;     <a href="https://github.com/UDFJDC-IngenieriaSoftware/IS%5F202610%5FE3/wiki/CoinCountAPP.pdf"> Proyecto CoinCount APP </a>
 
 &nbsp;   </li>
 
@@ -34,11 +30,7 @@
 
 &nbsp;   <li>
 
-&nbsp;     <a href="https://github.com/UDFJDC-IngenieriaSoftware/IS\_202610\_E3/wiki/FinancialSpends.pdf">
-
-&nbsp;       Proyecto Financial Spends
-
-&nbsp;     </a>
+&nbsp;     <a href="https://github.com/UDFJDC-IngenieriaSoftware/IS%5F202610%5FE3/wiki/FinancialSpends.pdf">Proyecto Financial Spends</a>
 
 &nbsp;   </li>
 
@@ -46,11 +38,7 @@
 
 &nbsp;   <li>
 
-&nbsp;     <a href="https://github.com/UDFJDC-IngenieriaSoftware/IS\_202610\_E3/wiki/Village.pdf">
-
-&nbsp;       Proyecto Village
-
-&nbsp;     </a>
+&nbsp;     <a href="https://github.com/UDFJDC-IngenieriaSoftware/IS%5F202610%5FE3/wiki/Village.pdf">Proyecto Village</a>
 
 &nbsp;   </li>
 
