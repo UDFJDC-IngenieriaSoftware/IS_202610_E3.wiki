@@ -5,6 +5,6 @@ Esta carpeta contiene el documento SDD del proyecto.
 </p>
 <hr>
 <ul>
-  <li><a href="https://docs.google.com/document/d/1PO9bKGqcGfHJu%5Fzt%5F5tjDFsG08SxPaY1/edit"> SDD </a></li>
+  <li><a href="https://udistritaleduco-my.sharepoint.com/:w:/g/personal/anramirezv%5Fudistrital%5Fedu%5Fco/IQC4cNon2RltR5Vlx%5FwHEdQ4ARJUb3pkRdwj1JdImaZXLXA?e=hDZCcm"> SDD </a></li>
 </ul>
 </div>
