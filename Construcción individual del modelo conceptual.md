@@ -7,5 +7,6 @@ Esta carpeta contiene la construcción individual del modelo conceptual.
 <ul>
   <li><a href="https://github.com/UDFJDC-IngenieriaSoftware/IS%5F202610%5FE3/wiki/SpendCountAndres.jpeg"> Andrés Ramírez Vásquez </a></li>
   <li><a href="https://github.com/UDFJDC-IngenieriaSoftware/IS%5F202610%5FE3/wiki/SpendCountFabian.jpg"> Fabián René García Perdomo </a></li>
+  <li><a href="https://github.com/UDFJDC-IngenieriaSoftware/IS%5F202610%5FE3/wiki/SpendCountDiego.jpg"> Diego Alexander Muñoz Reyes </a></li>
 </ul>
 </div>
